@@ -179,7 +179,7 @@
         ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
         if (raf) return;
         raf = requestAnimationFrame(() => {
-          card.style.transform = `perspective(900px) rotateY(${tx * 4.2}deg) rotateX(${-ty * 4.2}deg) translateY(-3px)`;
+          card.style.transform = `perspective(900px) rotateY(${tx * 4.2}deg) rotateX(${-ty * 4.2}deg) translateY(0px)`;
           raf = null;
         });
       });
@@ -191,7 +191,6 @@
   const outer = $('#railOuter');
   const rail = $('#rail');
   const railBar = $('#railBar');
-  const label = $('#cursorLabel');
   if (outer && rail) {
     let x = 0, target = 0, min = 0, v = 0, dragging = false, startX = 0, startTarget = 0, moved = 0, raf = null;
 
@@ -265,17 +264,6 @@
       target = Math.max(min, Math.min(0, target - e.deltaX * 1.15));
       kick();
     }, { passive: false });
-
-    /* cursor label */
-    if (label && window.matchMedia('(hover:hover)').matches) {
-      outer.addEventListener('mouseenter', () => label.classList.add('on'));
-      outer.addEventListener('mouseleave', () => label.classList.remove('on'));
-      window.addEventListener('mousemove', (e) => {
-        if (!label.classList.contains('on')) return;
-        label.style.left = e.clientX + 'px';
-        label.style.top = e.clientY + 'px';
-      });
-    }
 
     window.addEventListener('resize', measure);
     measure();

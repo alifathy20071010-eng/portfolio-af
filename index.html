@@ -51,8 +51,7 @@
       <a href="#top" data-close><span>01</span>Home</a>
       <a href="#work" data-close><span>02</span>Work<em>07 live</em></a>
       <a href="#about" data-close><span>03</span>About</a>
-      <a href="#mark" data-close><span>04</span>The mark<em>AF</em></a>
-      <a href="#contact" data-close><span>05</span>Contact</a>
+      <a href="#contact" data-close><span>04</span>Contact</a>
     </nav>
     <div>
       <div class="drawer-marquee" aria-hidden="true">Ali Fathy —</div>
@@ -75,7 +74,7 @@
     <div class="badge-wrap" aria-hidden="true">
       <div class="badge-cord"></div>
       <div class="badge">
-        <img class="bd-shot" src="assets/img/forma-sm.jpg" alt="">
+        <img class="bd-shot" src="assets/img/ali-badge.jpg" alt="Ali Fathy">
         <div class="bd-name">Ali Fathy</div>
         <div class="bd-role">Front-end / product</div>
         <div class="bd-code">
@@ -415,37 +414,10 @@
     <div class="rail-progress"><i id="railBar"></i></div>
   </section>
 
-  <!-- ============ RED NAME PANEL ============ -->
-  <section class="namepanel" aria-label="Ali Fathy — the name at full size">
-    <div class="np-meta">
-      <span>The name, at full size</span>
-      <span>Ali Fathy — 2026</span>
-    </div>
-    <div class="np-name"><span data-fit="1.05">Fathy</span></div>
-  </section>
-
-  <!-- ============ 3D MARK ============ -->
-  <section class="mark" id="mark">
-    <div class="mark-grid">
-      <div class="mark-stage" id="markStage">
-        <canvas id="markCanvas"></canvas>
-        <div class="mark-fallback">AF</div>
-        <span class="mark-tag">AF — initials, extruded</span>
-        <span class="mark-drag"><i></i> Drag to rotate</span>
-      </div>
-      <div class="mark-copy">
-        <span class="mono">(05) — The mark</span>
-        <h2>The logo in three dimensions</h2>
-        <p>There is no brand mark yet, so I built one from my own initials: <strong style="color:var(--white);font-weight:500">AF</strong>. Real geometry, lit in red, turning in the browser. It is not a client's logo and it is not pretending to be one.</p>
-        <p class="mono" style="color:var(--grey-2);margin-top:20px">Three.js — drag it, it keeps turning</p>
-      </div>
-    </div>
-  </section>
-
   <!-- ============ CLOSING ============ -->
   <section class="closing">
     <div class="cl-glow"></div>
-    <span class="mono">(06) — What's next</span>
+    <span class="mono">(05) — What's next</span>
     <h2>Builds it.<br><span class="row2">Ships it.</span></h2>
     <div class="cl-sub">
       <p>That's the whole method: make the thing, put it online, then keep fixing it. If you want the next one built, the door is open.</p>
@@ -457,7 +429,7 @@
   <section class="contact" id="contact">
     <div class="contact-top">
       <div>
-        <span class="mono">(07) — Contact</span>
+        <span class="mono">(06) — Contact</span>
         <h2>Let's talk</h2>
         <form class="form" id="form" novalidate>
           <div class="field">
@@ -507,33 +479,16 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="foot">
-    <div class="foot-grid">
-      <div class="foot-col">
-        <span class="mono">Sitemap</span>
+    <div class="foot-top">
+      <a class="foot-brand" href="#top">Ali Fathy</a>
+      <nav class="foot-nav" aria-label="Footer">
         <a href="#top">Home</a>
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
-      </div>
-      <div class="foot-col">
-        <span class="mono">Details</span>
-        <a href="mailto:alifathy20071010@gmail.com">Email</a>
-        <a href="https://alifathy20071010-eng.github.io/" target="_blank" rel="noopener">All projects ↗</a>
-        <a href="https://alifathy20071010-eng.github.io/extensions-gallery/" target="_blank" rel="noopener">50 extensions ↗</a>
-        <span>Egypt, working remotely</span>
-      </div>
-      <div class="foot-col">
-        <span class="mono">Social</span>
-        <a href="https://github.com/alifathy20071010-eng" target="_blank" rel="noopener">GitHub ↗</a>
-        <a href="https://alifathy20071010-eng.github.io/madarek-landing/" target="_blank" rel="noopener">Madarek ↗</a>
-      </div>
-      <div class="foot-col">
-        <span class="mono">Say hi</span>
-        <a href="mailto:alifathy20071010@gmail.com">alifathy20071010@gmail.com</a>
-        <a href="#contact">Start a project ↗</a>
-      </div>
+      </nav>
+      <a class="foot-mail" href="mailto:alifathy20071010@gmail.com">alifathy20071010@gmail.com</a>
     </div>
-    <div class="foot-name"><span data-fit="1.04">Ali Fathy</span></div>
     <div class="foot-bot">
       <span>© 2026 Ali Fathy</span>
       <span>Built by hand — HTML, CSS, JavaScript</span>
@@ -543,8 +498,6 @@
 
 </main>
 
-<div class="cursor-label" id="cursorLabel">Drag</div>
 <script src="assets/js/site.js" defer></script>
-<script type="module" src="assets/js/mark3d.js"></script>
 </body>
 </html>
