@@ -52,8 +52,8 @@ const A = [
   [0.66, 1.00], [0.34, 1.00]
 ];
 const F = [
-  [0.00, 0.00], [1.00, 0.00], [1.00, 0.22], [0.30, 0.22], [0.30, 0.45],
-  [0.86, 0.45], [0.86, 0.66], [0.30, 0.66], [0.30, 1.00], [0.00, 1.00]
+  [0.00, 0.00], [0.30, 0.00], [0.30, 0.44], [0.82, 0.44], [0.82, 0.62],
+  [0.30, 0.62], [0.30, 0.78], [1.00, 0.78], [1.00, 1.00], [0.00, 1.00]
 ];
 
 const mat = new THREE.MeshStandardMaterial({
@@ -93,8 +93,8 @@ const a = makeLetter(A);
 const f = makeLetter(F, { material: mat });
 a.scale.setScalar(scale);
 f.scale.setScalar(scale);
-a.position.set(-0.92, 0, 0);
-f.position.set(0.62, 0, 0);
+a.position.set(-1.12, 0, 0);
+f.position.set(0.95, 0, 0);
 group.add(a, f);
 
 /* thin red slab behind the letters, like a plinth */
@@ -110,7 +110,7 @@ const ring = new THREE.Mesh(ringGeo, ringMat);
 ring.position.set(-0.15, -0.05, -0.6);
 group.add(ring);
 
-group.rotation.set(-0.06, -0.42, 0);
+group.rotation.set(-0.06, -0.30, 0);
 scene.add(group);
 
 /* lights */
